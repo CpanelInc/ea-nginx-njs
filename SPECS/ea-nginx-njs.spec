@@ -1,7 +1,7 @@
 Name:           ea-nginx-njs
-Version:        1.0.2
+Version:        1.0.3
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4552 for more details
-%define release_prefix 5
+%define release_prefix 1
 Release:        %{release_prefix}%{?dist}.cpanel
 Summary:        njs scripting language for ea-nginx
 License:        2-clause BSD-like license
@@ -59,6 +59,9 @@ rm -rf %{buildroot}
 %attr(0755,root,root) %{_libdir}/nginx/modules/ngx_stream_js_module.so
 
 %changelog
+* Fri Dec 11 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.0.3-1
+- EA-13701: Update ea-nginx-njs from v1.0.2 to v1.0.3
+
 * Thu Dec 10 2026 Cory McIntire <cory.mcintire@webpros.com> - 1.0.2-5
 - EA-13699: Build against ea-nginx version v1.31.11
 
